@@ -55,7 +55,7 @@ destination_coords : str or list, optional
 
 Outputs
 -------
-out_dir/raw.fif : str
+out_dir/meg.fif : str
     Maxwell-filtered MEG data.
 out_dir_channels/channels.tsv : str
     Updated channels file with interpolated bad channels marked good (if channels file provided).
